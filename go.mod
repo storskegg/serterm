@@ -1,6 +1,6 @@
 module github.com/storskegg/serterm
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/gdamore/tcell/v2 v2.6.0
@@ -15,5 +15,5 @@ require (
 	github.com/rivo/uniseg v0.4.4 // indirect
 	golang.org/x/sys v0.6.0 // indirect
 	golang.org/x/term v0.6.0 // indirect
-	golang.org/x/text v0.8.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
